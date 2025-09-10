@@ -1,0 +1,6 @@
+{
+    "data_dir": "data/historical",
+    "default_capital": 100000.0,
+    "commission_rate": 0.001,
+    "logging_level": "INFO"
+}
